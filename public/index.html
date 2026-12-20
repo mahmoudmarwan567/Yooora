@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>كدبه ولا حقيقه؟</title>
+  <meta name="description" content="تحب تعرف كدبه ولا حقيقه؟">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💗</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&family=Tajawal:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="hearts" aria-hidden="true"></div>
+
+  <button id="intro" class="intro" aria-label="دوس هنا">
+    <span class="intro-heart" aria-hidden="true">💗</span>
+    <span class="intro-text">دوس هنا</span>
+  </button>
+
+  <audio id="bg-music" src="audio/omry-maak.mp3" loop preload="auto"></audio>
+  <button id="music-toggle" class="music" aria-pressed="false" aria-label="تشغيل الموسيقى">♪</button>
+
+  <main class="card">
+    <span class="badge" aria-hidden="true">💗</span>
+    <h1>تحب تعرف كدبه ولا حقيقه؟</h1>
+    <p class="hint">دوس 1 علشان تعرف الحقيقه و 2 علشان الكدبه</p>
+
+    <div class="choices">
+      <button class="truth" data-choice="1"><kbd>1</kbd> الحقيقه</button>
+      <button class="lie" data-choice="2"><kbd>2</kbd> الكدبه</button>
+    </div>
+
+    <p id="answer" class="answer" aria-live="polite"></p>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

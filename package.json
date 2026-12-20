@@ -1,0 +1,13 @@
+{
+  "name": "love-page",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "كدبه ولا حقيقه — romantic one-page site",
+  "scripts": {
+    "dev": "node server.js",
+    "build": "node build.js",
+    "preview": "node build.js && node server.js dist"
+  },
+  "engines": { "node": ">=18" }
+}
